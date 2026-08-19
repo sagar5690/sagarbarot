@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sagar Barot | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Inter,sans-serif;
+
+    background:linear-gradient(180deg,#07111f,#0d1b2a,#101827);
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+nav{
+
+    position:fixed;
+
+    top:20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:90%;
+
+    max-width:1100px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 30px;
+
+    border-radius:20px;
+
+    backdrop-filter:blur(20px);
+
+    background:rgba(255,255,255,.06);
+
+    z-index:1000;
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:800;
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+nav a:hover{
+
+    transform:translateY(-2px);
+}
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:160px 40px 100px;
+}
+
+.left{
+
+    flex:1;
+}
+
+.left h3{
+
+    color:#7dd3fc;
+
+    margin-bottom:15px;
+}
+
+.left h1{
+
+    font-size:72px;
+
+    margin-bottom:20px;
+}
+
+.left h2{
+
+    font-weight:400;
+
+    color:#cbd5e1;
+
+    margin-bottom:30px;
+}
+
+.left p{
+
+    max-width:600px;
+
+    line-height:1.8;
+
+    color:#94a3b8;
+
+    margin-bottom:40px;
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.btn{
+
+    padding:16px 32px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:rgba(255,255,255,.08);
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+}
+
+.right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.profile{
+
+    width:380px;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    animation:float 5s infinite ease-in-out;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.5);
+}
+
+.profile img{
+
+    width:100%;
+
+    display:block;
+}
+
+section{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:100px 40px;
+}
+
+.title{
+
+    font-size:42px;
+
+    margin-bottom:50px;
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+}
+
+.card{
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+.card h3{
+
+    margin-bottom:15px;
+}
+
+.card p{
+
+    color:#94a3b8;
+
+    line-height:1.7;
+}
+
+.skills{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+}
+
+.tag{
+
+    padding:12px 20px;
+
+    border-radius:100px;
+
+    background:rgba(255,255,255,.08);
+}
+
+footer{
+
+    padding:60px;
+
+    text-align:center;
+
+    color:#94a3b8;
+}
+
+@keyframes float{
+
+    50%{
+
+        transform:translateY(-15px);
+    }
+}
+
+@media(max-width:900px){
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+    }
+
+    .left h1{
+
+        font-size:52px;
+    }
+
+    nav ul{
+
+        display:none;
+    }
+
+    .profile{
+
+        width:300px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">SB</div>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#skills">Skills</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h3>TECHNOLOGY • AUTOMATION • AI</h3>
+
+<h1>Sagar Barot</h1>
+
+<h2>IT Engineer • QA • Cybersecurity</h2>
+
+<p>
+
+Building modern digital experiences through automation,
+security, and software engineering.
+
+Passionate about solving problems and exploring new
+technologies.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn" href="#projects">View Work</a>
+
+<a class="btn" href="#">Download CV</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="profile">
+
+<img src="profile.png" alt="Profile Picture">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About</h2>
+
+<div class="card">
+
+<p>
+
+Passionate IT engineer with experience in technical
+support, software development, automation, and cloud
+technologies.
+
+Focused on building efficient systems and continuously
+learning modern technologies.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Featured Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>NeuroFlow</h3>
+
+<p>AI-powered productivity platform.</p>
+
+</div>
+
+<div class="card">
+
+<h3>SecureScan</h3>
+
+<p>Cybersecurity analysis dashboard.</p>
+
+</div>
+
+<div class="card">
+
+<h3>CloudPulse</h3>
+
+<p>Cloud infrastructure monitoring platform.</p>
+
+</div>
+
+<div class="card">
+
+<h3>VisionHub</h3>
+
+<p>Computer vision and analytics solution.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technologies</h2>
+
+<div class="skills">
+
+<div class="tag">HTML</div>
+
+<div class="tag">CSS</div>
+
+<div class="tag">JavaScript</div>
+
+<div class="tag">PHP</div>
+
+<div class="tag">SQL</div>
+
+<div class="tag">Selenium</div>
+
+<div class="tag">Postman</div>
+
+<div class="tag">Git</div>
+
+<div class="tag">GitHub</div>
+
+<div class="tag">AWS</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="card">
+
+<p>Email: sagar@example.com</p>
+
+<p>GitHub: github.com/sagar</p>
+
+<p>LinkedIn: linkedin.com/in/sagar</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Sagar Barot
+
+</footer>
+
+</body>
+
+</html>
